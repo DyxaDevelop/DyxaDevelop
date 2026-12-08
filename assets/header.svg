@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="200" viewBox="0 0 854 200">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f0c29"/>
+      <stop offset="0.5" stop-color="#302b63"/>
+      <stop offset="1" stop-color="#24243e"/>
+    </linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font: 700 60px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: 1px; }
+    .desc  { font: 500 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: 2px; }
+    .fade  { opacity: 0; animation: fade 1.2s ease-out 0.2s forwards; }
+    .fade2 { opacity: 0; animation: fade 1.2s ease-out 0.7s forwards; }
+    @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+  <path fill="url(#g)" opacity="0.45">
+    <animate attributeName="d" dur="12s" repeatCount="indefinite"
+      values="M0 0H854V165Q640 205 427 165T0 165Z;M0 0H854V150Q640 120 427 160T0 175Z;M0 0H854V165Q640 205 427 165T0 165Z"/>
+  </path>
+  <path fill="url(#g)">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0 0H854V150Q640 185 427 150T0 150Z;M0 0H854V160Q640 130 427 145T0 140Z;M0 0H854V150Q640 185 427 150T0 150Z"/>
+  </path>
+  <text class="title fade" x="427" y="88" text-anchor="middle" fill="url(#t)">dyxadevelop</text>
+  <text class="desc fade2" x="427" y="126" text-anchor="middle" fill="#c4b5fd">FULL-STACK ENGINEER • WEB3 • CLOUD &amp; DEVOPS</text>
+</svg>
