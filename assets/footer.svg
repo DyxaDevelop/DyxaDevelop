@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="120" viewBox="0 0 854 120">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#24243e"/>
+      <stop offset="0.5" stop-color="#302b63"/>
+      <stop offset="1" stop-color="#0f0c29"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#g)" opacity="0.45">
+    <animate attributeName="d" dur="12s" repeatCount="indefinite"
+      values="M0 120H854V35Q640 -5 427 35T0 35Z;M0 120H854V50Q640 80 427 40T0 25Z;M0 120H854V35Q640 -5 427 35T0 35Z"/>
+  </path>
+  <path fill="url(#g)">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0 120H854V50Q640 15 427 50T0 50Z;M0 120H854V40Q640 70 427 55T0 60Z;M0 120H854V50Q640 15 427 50T0 50Z"/>
+  </path>
+</svg>
